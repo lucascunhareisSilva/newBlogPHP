@@ -79,7 +79,7 @@ body {
 }
 
 /* ---------- LIGHTBOX (estilo VSCO minimalista) ---------- */
-.lightbox {
+#lightbox {
     display: none;
     position: fixed;
     inset: 0;
@@ -90,11 +90,11 @@ body {
     padding: 2rem;
 }
 
-.lightbox.ativo {
+#lightbox.ativo {
     display: flex;
 }
 
-.lightbox img {
+#lightbox img {
     max-width: 90vw;
     max-height: 85vh;
     width: auto;
@@ -110,7 +110,8 @@ body {
     transform: scale(1.01);
 }
 
-.close-btn {
+
+#lightbox .close-btn {
     position: absolute;
     top: 1rem;
     right: 1.5rem;
@@ -125,7 +126,7 @@ body {
     transition: opacity 0.2s ease;
 }
 
-.close-btn:hover {
+#lightbox .close-btn:hover {
     opacity: 1;
 }
 

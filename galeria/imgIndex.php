@@ -5,11 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Galeria</title>
-    <link rel="stylesheet" href="style.css">
-    <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
->
+    <link rel="stylesheet" href="style.css?=v2">
 </head>
 <body>
 
@@ -45,12 +41,13 @@
             </div>
         </div>
     </section>
+</main>
 
-    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
     <button class="close-btn" id="close-btn" aria-label="Fechar">×</button>
     <img id="lightbox-image" src="" alt="">
 </div>
-</main>
 <script>
     (function () {
     const miniaturas = document.querySelectorAll('.quadro img');
