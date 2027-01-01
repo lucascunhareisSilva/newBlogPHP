@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+/* Container central da página */
+.pagina {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2.2rem 1.5rem;
+}
+
+/* ---------- TOPO / NAV ---------- */
+.topo {
+    margin-bottom: 2rem;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 0.4rem;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: opacity 0.2s ease;
+}
+
+.menu a:hover {
+    opacity: 0.65;
+}
+
+/* ---------- CAIXA COM BORDA ---------- */
+.caixa {
+    border: 1px solid #242424;
+    padding: 2.6rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+    min-height: 430px;
+    background-color: #020202;
+}
+
+/* Coluna esquerda */
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    max-width: 380px;
+}
+
+.texto h1 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 1.2rem;
+}
+
+.texto p {
+    font-size: 1.05rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #e5e5e5;
+}
+
+/* Redes sociais */
+.redes {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 2.5rem;
+}
+
+.redes a {
+    color: #fff;
+    display: inline-flex;
+    width: 26px;
+    height: 26px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.redes a:hover {
+    opacity: 0.7;
+    transform: translateY(-1px);
+}
+
+.redes .fa-brands {
+    width: 100%;
+    height: 100%;
+}
+
+/* Coluna direita (sua imagem) */
+.imagem {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem img {
+    max-width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    display: block;
+    filter: invert(1);
+    /* Ajuda a misturar a arte com o fundo preto */
+    mix-blend-mode: screen;
+}
+
+/* ---------- RESPONSIVO MOBILE ---------- */
+@media screen and (max-width: 768px) {
+    .pagina {
+        padding: 1.5rem 1rem;
+    }
+
+    .menu {
+        padding: 0;
+    }
+
+    .menu a {
+        font-size: 0.7rem;
+    }
+
+    .caixa {
+        flex-direction: column;
+        padding: 2rem 1.5rem;
+        min-height: auto;
+        gap: 2.5rem;
+    }
+
+    .conteudo {
+        max-width: 100%;
+        gap: 2rem;
+    }
+
+    .texto h1 {
+        font-size: 2.4rem;
+    }
+
+    .texto p {
+        font-size: 0.98rem;
+    }
+
+    .imagem {
+        order: 2;
+    }
+
+    .imagem img {
+        max-height: 280px;
+    }
+
+    .redes {
+        margin-top: 0;
+    }
+}
